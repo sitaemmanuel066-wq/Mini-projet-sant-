@@ -1,0 +1,13 @@
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Environnements virtuels
+venv/
+env/
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
+
+# Fichiers de configuration sensibles
+.env
